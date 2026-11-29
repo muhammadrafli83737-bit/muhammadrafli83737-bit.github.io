@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobi - Muh. Rafli</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .hobi-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .hobi-header {
+            text-align: center;
+            margin-bottom: 45px;
+            animation: muncul 1s ease;
+        }
+
+        .hobi-header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .hobi-header span {
+            color: #00d9ff;
+        }
+
+        .hobi-header p {
+            color: #aaa;
+            line-height: 1.7;
+        }
+
+        .hobi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .hobi-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(0,217,255,0.2);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: 0.4s;
+            animation: naik 0.8s ease both;
+        }
+
+        .hobi-card:hover {
+            transform: translateY(-10px);
+            border-color: #00d9ff;
+            box-shadow: 0 10px 30px rgba(0,217,255,0.15);
+        }
+
+        .hobi-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+            transition: 0.5s;
+        }
+
+        .hobi-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .hobi-info {
+            padding: 22px;
+        }
+
+        .hobi-info h2 {
+            color: #00d9ff;
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .hobi-info p {
+            color: #bbb;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .hobi-footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #aaa;
+        }
+
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes naik {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:600px) {
+            .hobi-header h1 {
+                font-size: 29px;
+            }
+
+            .hobi-card img {
+                height: 210px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">RAFLI<span>.</span></div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="hobi.html" class="active">Hobi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- KONTEN HOBI -->
+    <main class="hobi-container">
+
+        <div class="hobi-header">
+            <h1>Hobi <span>Mobile Legends</span></h1>
+            <p>
+                Salah satu hobi saya adalah bermain Mobile Legends.
+                Berikut beberapa dokumentasi akun dan perjalanan permainan saya.
+            </p>
+        </div>
+
+        <div class="hobi-grid">
+
+            <!-- FOTO 1: PROFIL ML -->
+            <div class="hobi-card">
+                <img src="profil-ml.jpg"
+                     alt="Profil Mobile Legends">
+
+                <div class="hobi-info">
+                    <h2>Profil ML</h2>
+                    <p>
+                        Dokumentasi profil akun Mobile Legends saya.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 2: KOLEKSI SKIN -->
+            <div class="hobi-card">
+                <img src="koleksi-skin.jpg"
+                     alt="Koleksi Skin Mobile Legends">
+
+                <div class="hobi-info">
+                    <h2>Koleksi Skin</h2>
+                    <p>
+                        Beberapa koleksi skin hero yang saya miliki
+                        di Mobile Legends.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 3: HASIL SEASON -->
+            <div class="hobi-card">
+                <img src="hasil-season.jpg"
+                     alt="Hasil Pertandingan Season Ini">
+
+                <div class="hobi-info">
+                    <h2>Hasil Pertandingan Season Ini</h2>
+                    <p>
+                        Dokumentasi hasil pertandingan dan statistik
+                        permainan saya pada season ini.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hobi-footer">
+            <p>© 2026 Muh. Rafli | Personal Portfolio</p>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
